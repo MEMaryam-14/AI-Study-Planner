@@ -1,0 +1,6 @@
+pip install ttkbootstrap matplotlib pandas scikit-learn
+pip install customtkinter pandas
+
+
+
+Dependency to download to run the project smoothly 

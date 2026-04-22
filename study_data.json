@@ -1,0 +1,523 @@
+{
+    "Maryam": {
+        "plans": {
+            "Mid term": {
+                "plan": [
+                    {
+                        "date": "2025-10-29",
+                        "subject": "Maths",
+                        "minutes": 173,
+                        "difficulty": "Hard",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-10-29",
+                        "subject": "English",
+                        "minutes": 115,
+                        "difficulty": "Easy",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-10-29",
+                        "subject": "Physics",
+                        "minutes": 173,
+                        "difficulty": "Hard",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-10-29",
+                        "subject": "Urdu",
+                        "minutes": 138,
+                        "difficulty": "Medium",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-10-30",
+                        "subject": "Physics",
+                        "minutes": 173,
+                        "difficulty": "Hard",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-10-30",
+                        "subject": "Urdu",
+                        "minutes": 138,
+                        "difficulty": "Medium",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-10-30",
+                        "subject": "English",
+                        "minutes": 115,
+                        "difficulty": "Easy",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-10-30",
+                        "subject": "Maths",
+                        "minutes": 173,
+                        "difficulty": "Hard",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-10-31",
+                        "subject": "Urdu",
+                        "minutes": 138,
+                        "difficulty": "Medium",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-10-31",
+                        "subject": "Maths",
+                        "minutes": 173,
+                        "difficulty": "Hard",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-10-31",
+                        "subject": "Physics",
+                        "minutes": 173,
+                        "difficulty": "Hard",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-10-31",
+                        "subject": "English",
+                        "minutes": 115,
+                        "difficulty": "Easy",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-11-01",
+                        "subject": "Urdu",
+                        "minutes": 138,
+                        "difficulty": "Medium",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-11-01",
+                        "subject": "English",
+                        "minutes": 115,
+                        "difficulty": "Easy",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-11-01",
+                        "subject": "Maths",
+                        "minutes": 173,
+                        "difficulty": "Hard",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-11-01",
+                        "subject": "Physics",
+                        "minutes": 173,
+                        "difficulty": "Hard",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-11-02",
+                        "subject": "Maths",
+                        "minutes": 173,
+                        "difficulty": "Hard",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-11-02",
+                        "subject": "English",
+                        "minutes": 115,
+                        "difficulty": "Easy",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-11-02",
+                        "subject": "Physics",
+                        "minutes": 173,
+                        "difficulty": "Hard",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-11-02",
+                        "subject": "Urdu",
+                        "minutes": 138,
+                        "difficulty": "Medium",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-11-03",
+                        "subject": "Urdu",
+                        "minutes": 138,
+                        "difficulty": "Medium",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-11-03",
+                        "subject": "Maths",
+                        "minutes": 173,
+                        "difficulty": "Hard",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-11-03",
+                        "subject": "Physics",
+                        "minutes": 173,
+                        "difficulty": "Hard",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-11-03",
+                        "subject": "English",
+                        "minutes": 115,
+                        "difficulty": "Easy",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-11-04",
+                        "subject": "Urdu",
+                        "minutes": 138,
+                        "difficulty": "Medium",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-11-04",
+                        "subject": "English",
+                        "minutes": 115,
+                        "difficulty": "Easy",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-11-04",
+                        "subject": "Maths",
+                        "minutes": 173,
+                        "difficulty": "Hard",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-11-04",
+                        "subject": "Physics",
+                        "minutes": 173,
+                        "difficulty": "Hard",
+                        "status": "Pending"
+                    }
+                ]
+            }
+        },
+        "current_plan": "Mid term"
+    },
+    "Arham": {
+        "plans": {
+            "asd": {
+                "plan": [
+                    {
+                        "date": "2025-10-29",
+                        "subject": "asd",
+                        "minutes": 80,
+                        "difficulty": "Medium",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-10-29",
+                        "subject": "addd",
+                        "minutes": 80,
+                        "difficulty": "Medium",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-10-29",
+                        "subject": "ddd",
+                        "minutes": 80,
+                        "difficulty": "Medium",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-10-30",
+                        "subject": "ddd",
+                        "minutes": 80,
+                        "difficulty": "Medium",
+                        "status": "Done"
+                    },
+                    {
+                        "date": "2025-10-30",
+                        "subject": "asd",
+                        "minutes": 80,
+                        "difficulty": "Medium",
+                        "status": "Done"
+                    },
+                    {
+                        "date": "2025-10-30",
+                        "subject": "addd",
+                        "minutes": 80,
+                        "difficulty": "Medium",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-10-31",
+                        "subject": "ddd",
+                        "minutes": 80,
+                        "difficulty": "Medium",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-10-31",
+                        "subject": "addd",
+                        "minutes": 80,
+                        "difficulty": "Medium",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-10-31",
+                        "subject": "asd",
+                        "minutes": 80,
+                        "difficulty": "Medium",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-11-01",
+                        "subject": "ddd",
+                        "minutes": 80,
+                        "difficulty": "Medium",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-11-01",
+                        "subject": "addd",
+                        "minutes": 80,
+                        "difficulty": "Medium",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-11-01",
+                        "subject": "asd",
+                        "minutes": 80,
+                        "difficulty": "Medium",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-11-02",
+                        "subject": "ddd",
+                        "minutes": 80,
+                        "difficulty": "Medium",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-11-02",
+                        "subject": "asd",
+                        "minutes": 80,
+                        "difficulty": "Medium",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-11-02",
+                        "subject": "addd",
+                        "minutes": 80,
+                        "difficulty": "Medium",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-11-03",
+                        "subject": "ddd",
+                        "minutes": 80,
+                        "difficulty": "Medium",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-11-03",
+                        "subject": "asd",
+                        "minutes": 80,
+                        "difficulty": "Medium",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-11-03",
+                        "subject": "addd",
+                        "minutes": 80,
+                        "difficulty": "Medium",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-11-04",
+                        "subject": "asd",
+                        "minutes": 80,
+                        "difficulty": "Medium",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-11-04",
+                        "subject": "addd",
+                        "minutes": 80,
+                        "difficulty": "Medium",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-11-04",
+                        "subject": "ddd",
+                        "minutes": 80,
+                        "difficulty": "Medium",
+                        "status": "Pending"
+                    }
+                ]
+            },
+            "aaaa": {
+                "plan": [
+                    {
+                        "date": "2025-10-29",
+                        "subject": "asddd",
+                        "minutes": 120,
+                        "difficulty": "Medium",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-10-29",
+                        "subject": "asd",
+                        "minutes": 120,
+                        "difficulty": "Medium",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-10-30",
+                        "subject": "asddd",
+                        "minutes": 120,
+                        "difficulty": "Medium",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-10-30",
+                        "subject": "asd",
+                        "minutes": 120,
+                        "difficulty": "Medium",
+                        "status": "Done"
+                    },
+                    {
+                        "date": "2025-10-31",
+                        "subject": "asd",
+                        "minutes": 120,
+                        "difficulty": "Medium",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-10-31",
+                        "subject": "asddd",
+                        "minutes": 120,
+                        "difficulty": "Medium",
+                        "status": "Done"
+                    },
+                    {
+                        "date": "2025-11-01",
+                        "subject": "asddd",
+                        "minutes": 120,
+                        "difficulty": "Medium",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-11-01",
+                        "subject": "asd",
+                        "minutes": 120,
+                        "difficulty": "Medium",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-11-02",
+                        "subject": "asd",
+                        "minutes": 120,
+                        "difficulty": "Medium",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-11-02",
+                        "subject": "asddd",
+                        "minutes": 120,
+                        "difficulty": "Medium",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-11-03",
+                        "subject": "asddd",
+                        "minutes": 120,
+                        "difficulty": "Medium",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-11-03",
+                        "subject": "asd",
+                        "minutes": 120,
+                        "difficulty": "Medium",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-11-04",
+                        "subject": "asd",
+                        "minutes": 120,
+                        "difficulty": "Medium",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-11-04",
+                        "subject": "asddd",
+                        "minutes": 120,
+                        "difficulty": "Medium",
+                        "status": "Pending"
+                    }
+                ]
+            }
+        },
+        "current_plan": "aaaa"
+    },
+    "asd": {
+        "plans": {
+            "asd": {
+                "plan": [
+                    {
+                        "date": "2025-10-29",
+                        "subject": "asdsd",
+                        "minutes": 300,
+                        "difficulty": "Medium",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-10-30",
+                        "subject": "asdsd",
+                        "minutes": 300,
+                        "difficulty": "Medium",
+                        "status": "Done"
+                    },
+                    {
+                        "date": "2025-10-31",
+                        "subject": "asdsd",
+                        "minutes": 300,
+                        "difficulty": "Medium",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-11-01",
+                        "subject": "asdsd",
+                        "minutes": 300,
+                        "difficulty": "Medium",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-11-02",
+                        "subject": "asdsd",
+                        "minutes": 300,
+                        "difficulty": "Medium",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-11-03",
+                        "subject": "asdsd",
+                        "minutes": 300,
+                        "difficulty": "Medium",
+                        "status": "Pending"
+                    },
+                    {
+                        "date": "2025-11-04",
+                        "subject": "asdsd",
+                        "minutes": 300,
+                        "difficulty": "Medium",
+                        "status": "Pending"
+                    }
+                ]
+            }
+        },
+        "current_plan": "asd"
+    }
+}
